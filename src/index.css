@@ -1,0 +1,4 @@
+/* Global styles not covered by MUI CssBaseline */
+html, body, #root {
+  height: 100%;
+}
